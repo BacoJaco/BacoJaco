@@ -30,7 +30,7 @@
 <!-- releases:start -->
 <table>
   <tr>
-    <td width="400" align="center"><b>Tidepool</b><br><a href="https://github.com/BacoJaco/tidepool/releases/tag/v0.1.5">v0.1.5</a></td>
+    <td width="400" align="center"><b>Tidepool</b><br><a href="https://github.com/BacoJaco/tidepool/releases/tag/v0.1.6">v0.1.6</a></td>
     <td width="400" align="center"><b>Declutter</b><br><a href="https://github.com/BacoJaco/declutter/releases/tag/v1.1">v1.1</a></td>
     <td width="400" align="center"><b>Loose Ends</b><br><a href="https://github.com/BacoJaco/loose-ends/releases/tag/v2.1.1">v2.1.1</a></td>
   </tr>
