@@ -2,8 +2,6 @@
 
 <p align="center">Third-year computer science student at <b>UC San Diego</b>.</p>
 
-<p align="center"><!-- contributions:start --><b>883</b><!-- contributions:end --> Total Contributions</p>
-
 <p align="center">
   <a href="https://jacobmcl.dev"><img src="./assets/website.svg" alt="Website"></a>
   <a href="https://www.linkedin.com/in/jacob-mcl"><img src="./assets/linkedin.svg" alt="LinkedIn"></a>
